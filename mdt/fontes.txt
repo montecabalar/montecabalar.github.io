@@ -1,0 +1,14 @@
+Monte Cabalar · Validación topográfica · 20.12.2026
+MDT PNOA-LiDAR © scne.es, IGN, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+Recorte WCS con compresión sen perda, EPSG:25830, 800 × 1720 celas de 5 m, cotas enteiras en metros.
+https://servicios.idee.es/wcs-inspire/mdt?SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=Elevacion25830_5&SUBSET=X(47400,51400)&SUBSET=Y(4729500,4738100)&FORMAT=image%2Ftiff
+Puntos da ruta e apoios 1–7 do Atlas do Monte Cabalar. Percorrido de gconstenla, Wikiloc 300774931.
+Aeroxeradores do DOG núm. 186 do 30.09.2026
+https://www.xunta.gal/dog/Publicados/2026/20260930/AnuncioG0760-220926-0003_gl.html
+Os CSV empregan punto e coma como separador. As coordenadas levan punto decimal e as alturas, coma.
+S é o inicio e fin. A–H son paradas. 1–7 son apoios. A01N–A03N e A01S–A03S son aeroxeradores.
+B indica buxeiro por riba do relevo, P só a parte superior da pa, O oculto e V algún tramo do apoio de 30 m á vista. Clase anterior corresponde á interpolación de 431 puntos dos aeroxeradores.
+O limiar é a altura mínima sobre o terreo na base para superar os obstáculos do perfil. Realizouse interpolación bilinear entre centros de cela en UTM 30N. Para cada fracción u entre 0 e 1, excluído 0, calcúlase
+[z(u) + d²u(1-u)/(2R) − (1-u)(z(0)+1,65)]/u − z(1).
+Tómase o máximo, como mínimo cero. d é a distancia en planta UTM 29N e R = 6.371.000 m. Sen refracción, vexetación, edificios nin modificacións das obras. Mostra cada metro ou menos e control GDAL cada 0,5 m ou menos. A resolución real segue sendo de 5 m. As clases calcúlanse antes de redondear. Limiar inferior a 118,6 m para B e inferior a 206,1 m para B ou P. Para V, inferior a 30 m.
+Mínimo e máximo inclúen o escenario central, oito desprazamentos de 5 m cada 45° e dúas alturas dos ollos (1,50 e 1,80 m) no punto central. Non son intervalos de confianza. Non se comprobou a visibilidade no campo.

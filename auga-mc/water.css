@@ -1,0 +1,32 @@
+.wc{--sea:#13556a;--sand:#f5f2e8;--ink:#163d34}
+.wc a{color:var(--sea);font-weight:600;text-underline-offset:3px}
+.wc .wd,.wc .wb button,a.wd{display:inline-block;border:0;border-radius:7px;background:#145569;color:white;padding:11px 15px;font:600 16px system-ui;text-decoration:none;cursor:pointer}
+.wc .wd:hover,.wc .wb button:hover,a.wd:hover{background:#193a32}
+.wc small{color:#145569;font-weight:bold;letter-spacing:.04em}
+.wc h3{margin:8px 0;font:normal 30px Georgia,serif}
+.ww,.wb{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 20px}
+.wc .wb button{flex:1;padding:13px 0}
+.wgrid{display:grid;grid-template-columns:1.18fr 1fr;gap:28px}
+.wc .watermap{display:block;width:100%;border-radius:12px}
+.wc .wbar{color:white;background:#123d4c;font-weight:600;border-radius:10px;padding:14px 18px;margin:18px 0}
+.wc .wl,.wc .wsource,#filehint,#wstatus{font-size:14px;line-height:1.55}
+.wl b{color:#00668e}
+.wc .watermap g{cursor:pointer;fill:#16382f}
+.wc .watermap g[aria-pressed=true],.wc .watermap g:focus,.wc .watermap g:hover{fill:#a74118}
+.wc .wb button[aria-pressed=true]{background:#a74118}
+.wc [hidden]{display:none!important}
+.wc article img{display:block;object-fit:cover;width:100%;height:196px;border-radius:10px;margin-bottom:10px}
+.wfact{background:#e2eeed;border-left:4px solid #176a80;padding:11px;font-size:15px;margin-bottom:12px}
+#descargas{padding:22px;border:1px solid #cad6ce;border-radius:14px;background:white;margin:20px auto}
+#descargas details{padding:12px 0;border-top:1px solid #d5dfd9}
+#descargas summary{color:#123d4c;cursor:pointer;font-weight:650}
+#descargas details button{margin-top:12px;font-size:14px}
+#descargas ul{list-style:none;padding:0;max-height:375px;overflow:auto;overflow-wrap:anywhere}
+#descargas li a{display:block;padding:9px 5px;font-size:15px}
+#descargas li:nth-child(odd){background:#f1f5f2}
+#wfind{display:block;width:100%;padding:11px;border:1px solid #708980;border-radius:6px;margin:6px 0 14px;font:inherit}
+#wstatus:not(:empty){position:sticky;top:5px;padding:12px;color:#fff;background:#174d46;z-index:4;overflow-wrap:anywhere}
+.wgroup{padding:8px 0 14px;display:flex;gap:15px;flex-wrap:wrap}
+.wgroup button,.wgroup a{font:600 14px system-ui;border:none;background:none;text-decoration:underline;color:#155a69;cursor:pointer;padding:7px 0}
+#mc-title{min-width:0;overflow-wrap:anywhere}
+@media(max-width:850px){.wgrid{grid-template-columns:1fr;gap:5px}.wc h2{font-size:34px}#descargas{padding:14px}.wc .wd{font-size:15px}.wc .wb button{padding:12px 0}#mc-view .mc-top{gap:2px;padding:8px}#mc-view #mc-title{font-size:14px}}

@@ -1,0 +1,14 @@
+#historia{margin:2rem auto;scroll-margin-top:100px;background:#f6f5eb;border-radius:20px;padding:clamp(16px,3vw,36px);color:#163d34}
+#historia h3,.hc h4{font-family:Georgia,serif;color:#164638;margin:.5em 0;line-height:1.13}
+#historia h3{font-size:clamp(29px,4vw,47px)}.hc h4{font-size:clamp(23px,3vw,32px)}
+.hc p,.hn p{font-size:16px;line-height:1.6;color:#27463c;margin:.6em 0}
+#historia .ht{display:flex;flex-wrap:wrap;gap:6px;margin:16px 0}
+#historia button{font:600 15px system-ui;padding:10px 14px;border:1px solid #759b8b;background:white;color:#174e40;border-radius:22px;cursor:pointer}
+#historia button[aria-pressed=true]{color:white;background:#105a49}
+.hc[hidden]{display:none!important}.hc{display:grid;grid-template-columns:1fr 1fr;gap:5%;align-items:center;margin:20px 0}
+.hc img,.hc svg{display:block;width:100%;height:auto;max-height:340px;object-fit:cover;border-radius:14px}
+.hn{grid-column:1/-1;background:#f6f5eb;border-left:4px solid #b58546;padding:14px;margin:15px 0}
+#historia a,.hn a{color:#09594a;text-decoration:underline;text-underline-offset:3px}
+#historia details{margin:1em 0}#historia summary{cursor:pointer;font-weight:bold}
+#videos video{object-fit:contain;background:#101c1a}#videos video.fadefirst{filter:brightness(2.6) contrast(1.13)}
+@media(max-width:780px){.hc{display:block}.hc svg,.hc img{margin:1rem 0}}

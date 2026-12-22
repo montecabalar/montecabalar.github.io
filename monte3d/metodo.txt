@@ -1,0 +1,14 @@
+Monte Cabalar · Simulación 3D / Simulação 3D
+GL
+MDT PNOA-LiDAR de 5 m e ortofotos PNOA MA do atlas. © IGN, scne.es, CC BY 4.0. Recorte local, adaptación cartográfica e modelado 3D. A ortofoto pode proceder de datas distintas e a resolución varía segundo a zona. Non se simulan as obras auxiliares nin a corta da vexetación. As dimensións transversais das torres, os apoios e os cables son ilustrativas. A orientación dos rotores e o xiro non reproducen vento medido.
+Visibilidade potencial. Cada fila representa un punto da malla de 20 m en ETRS89 / UTM 30N (EPSG:25830). 1 indica que a punta da pa na vertical, a 206,1 m sobre o terreo, superaría o relevo. 0 indica que quedaría oculta. Total é a suma dos seis valores. Observación a 1,65 m, interpolación bilinear do MDT cada 2,5 m como máximo e curvatura da Terra cun raio de 6.371 km, sen refracción. Non se modelan obstáculos sobre o terreo. As nove paradas usan os 54 perfís de maior detalle do estudo. A perspectiva gráfica non substitúe o cálculo.
+PT
+MDT PNOA-LiDAR de 5 m e ortofotos PNOA MA do atlas. © IGN, scne.es, CC BY 4.0. Recorte local, adaptação cartográfica e modelação 3D. A ortofoto pode incluir datas e resoluções diferentes. Não se simulam as obras auxiliares nem o corte de vegetação. As dimensões transversais das torres, dos apoios e dos cabos são ilustrativas. A orientação e a rotação não reproduzem vento medido.
+Visibilidade potencial. Cada linha corresponde a um ponto da malha de 20 m em ETRS89 / UTM 30N (EPSG:25830). 1 indica que a ponta da pá na vertical, a 206,1 m, ficaria visível acima do relevo. 0 indica que ficaria oculta. Total é a soma dos seis valores. Olhos a 1,65 m, interpolação bilinear do MDT a intervalos máximos de 2,5 m e curvatura da Terra com raio de 6 371 km, sem refração. Excluem-se obstáculos acima do solo. As nove paragens usam os 54 perfis de maior detalhe do estudo. A perspetiva gráfica não substitui o cálculo.
+
+MDT 05 / PNOA MA © IGN · https://www.scne.es/ · https://creativecommons.org/licenses/by/4.0/
+Roteiro / Percurso · gconstenla · Wikiloc 300774931
+PXOM A Estrada 2013 · PBA 2026 · Atlas da Estrada
+DOG 186, 30.09.2026 · https://www.xunta.gal/dog/Publicados/2026/20260930/AnuncioG0760-220926-0003_gl.html
+LAT 132 kV · https://aestrada.gal/wp-content/uploads/2026/10/RBDA_Planos_LAT.pdf
+Three.js / fflate · MIT · licenzas incluídas no HTML / licenças incluídas no HTML

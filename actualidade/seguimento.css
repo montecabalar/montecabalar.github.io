@@ -1,0 +1,26 @@
+#actualidade{scroll-margin-top:85px;color:#183b33}
+#actualidade .nw-lead{background:#123d34;color:#fffdf4;padding:clamp(20px,4vw,48px);border-radius:18px;margin:20px 0}
+#actualidade .nw-bar,#actualidade .nw-actions{display:flex;align-items:center;gap:12px 22px;flex-wrap:wrap}
+#actualidade .nw-bar{justify-content:space-between}
+#actualidade .nw-label,#actualidade time{font:700 13px/1.5 Arial,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#835023}
+#actualidade .nw-lead .nw-label{color:#f4d396}
+#actualidade h3{font:normal clamp(25px,3vw,37px)/1.13 Georgia,serif;color:inherit;margin:18px 0 12px}
+#actualidade p{font:17px/1.55 Arial,sans-serif;color:inherit;max-width:76ch;margin:10px 0 16px}
+#actualidade a{color:#075945;font:600 16px/1.55 Arial,sans-serif;text-decoration:underline;text-underline-offset:4px}
+#actualidade .nw-lead a{color:#ffebbb}
+#actualidade .nw-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+#actualidade .nw-box{border:1px solid #c9d8cd;background:#fffef9;padding:clamp(18px,3vw,32px);border-radius:14px}
+#actualidade .nw-box h3{font-size:clamp(23px,2.4vw,30px);margin:10px 0}
+#actualidade .nw-line{background:#edeadc;border-radius:12px;padding:20px;margin:16px 0 36px}
+#actualidade button{cursor:pointer;background:transparent;color:#144637;border:1px solid #618479;font:600 15px/1.25 Arial,sans-serif;padding:11px 16px;border-radius:28px}
+#actualidade button[aria-pressed=true]{background:#124c3f;color:white}
+#actualidade .nw-feed{margin:24px 0 28px 8px;padding:0;list-style:none;border-left:2px solid #b9cbbf}
+#actualidade .nw-feed li{position:relative;padding:0 0 26px 26px;margin:0}
+#actualidade .nw-feed li:last-child{padding-bottom:0}
+#actualidade .nw-feed li:before{content:"";position:absolute;background:#186353;border:4px solid #f6f5ed;left:-10px;top:2px;width:10px;height:10px;box-sizing:content-box;border-radius:50%}
+#actualidade .nw-feed li[data-kind="2"]:before{background:#ac642e}
+#actualidade h4{font:700 23px/1.25 Georgia,serif;margin:6px 0;color:#163e34}
+#actualidade [hidden]{display:none!important}
+#actualidade .nw-end{border-top:1px solid #acc1b4;padding-top:12px}
+@media(max-width:730px){#actualidade .nw-pair{grid-template-columns:1fr}#actualidade .nw-actions{gap:9px}#actualidade p{font-size:16px}}
+@media(min-width:1512px) and (max-width:1850px){#mc-head #mc-nav{gap:9px;font-size:12.5px}}

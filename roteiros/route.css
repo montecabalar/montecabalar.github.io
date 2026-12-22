@@ -1,0 +1,19 @@
+#roteiros{scroll-margin-top:15px;--pine:#163e32;--rust:#99451f}
+#roteiros .rtgrid{display:grid;grid-template-columns:1.16fr 1fr;gap:28px;align-items:start}
+#roteiros .rtmap{display:block;width:100%;border-radius:14px;font:700 20px system-ui}
+#roteiros [data-stop]{cursor:pointer;fill:var(--pine)}
+#roteiros [data-stop]:is(:focus,:hover,[aria-pressed=true]){fill:var(--rust);background:var(--rust)}
+#roteiros [data-peak]:not(.on),#roteiros [hidden]{display:none}
+#roteiros .rtbuttons{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0}
+#roteiros button,#roteiros .rtfile{border:none;border-radius:7px;color:white;background:var(--pine);font:600 16px system-ui;padding:11px 14px;text-decoration:none;min-width:42px}
+#roteiros .rtphoto{width:100%;height:clamp(170px,17vw,235px);object-fit:cover;border-radius:12px;display:block;margin-bottom:12px}
+#roteiros h3{font:normal 30px/1.1 Georgia;margin:8px 0}
+#roteiros p{margin:10px 0}
+#roteiros small,#roteiros summary{font:600 14px/1.5 system-ui;color:var(--rust);letter-spacing:.025em}
+#roteiros summary{cursor:pointer}
+#roteiros .rtlinks a,#roteiros details a{color:var(--pine);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+#roteiros .rtstats{display:flex;flex-wrap:wrap;gap:8px 24px;margin:20px 0;background:var(--pine);color:#fff7dc;padding:15px 20px;border-radius:10px;font-weight:600}
+#roteiros .rtline{display:flex;justify-content:space-between;font-size:14px}
+#roteiros details{margin-top:15px;font-size:15px}
+@media(max-width:850px){#roteiros .rtgrid{grid-template-columns:1fr;gap:4px}#roteiros .rtbuttons{gap:4px}#roteiros button{min-width:0;padding:10px 0;flex:1}#roteiros h2{font-size:35px}}
+@media(min-width:1512px) and (max-width:1630px){#mc-head nav{font-size:13px;gap:11px}}

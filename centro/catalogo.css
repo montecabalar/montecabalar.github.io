@@ -1,0 +1,25 @@
+#coleccion{margin:1rem 0 2rem;color:#153a34;scroll-margin-top:100px}
+#coleccion .dc-bar{background:#10493d;color:white;padding:clamp(16px,3vw,30px);border-radius:18px}
+#coleccion .dc-top,#coleccion .dc-tabs,#coleccion .dc-links{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+#coleccion .dc-top{justify-content:space-between}
+#coleccion input{border:none;background:white;color:#18392e;font:16px system-ui;flex:1 1 270px;max-width:100%;min-width:0;border-radius:8px;padding:13px}
+#coleccion .dc-bar a{color:white;text-decoration:underline;padding:6px}
+#coleccion .dc-tabs{margin-top:16px}
+#coleccion button{font:600 15px system-ui;color:white;border:1px solid #97c1b4;background:transparent;padding:10px 15px;border-radius:30px;cursor:pointer}
+#coleccion button[aria-pressed=true],#coleccion button:hover{background:#f9edca;color:#16382d}
+#coleccion :focus-visible{outline:3px solid #df9d41;outline-offset:3px}
+#coleccion output{display:block;padding:14px 0;font:600 15px system-ui}
+.dc-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,295px),1fr));gap:16px}
+#coleccion .dc-entry{padding:20px;display:flex;flex-direction:column;background:#fff;border:1px solid #d5e0d9;border-radius:14px;min-width:0;overflow-wrap:anywhere}
+#coleccion [hidden]{display:none!important}
+#coleccion .dc-entry img{width:100%;height:175px;object-fit:contain;background:#f3f5ee;margin-bottom:16px;border-radius:7px}
+#coleccion small{font:bold 12px system-ui;letter-spacing:.07em;color:#805127;text-transform:uppercase}
+#coleccion h4{font:700 22px/1.18 Georgia,serif;color:#124738;margin:10px 0}
+#coleccion p{font:16px/1.5 system-ui;color:#334e46;margin:0 0 16px}
+#coleccion .dc-links{margin-top:auto;gap:8px 16px}
+#coleccion .dc-links a{font:600 15px system-ui;color:#075b49;text-decoration:underline;text-underline-offset:3px;padding:6px 0}
+#coleccion .dc-entry:first-child{background:#eef4e9}
+#documentacion #descargas{scroll-margin-top:90px}
+#mc-contact{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:10px;padding:22px 4px 8px;color:inherit;font:600 clamp(14px,3vw,18px) system-ui;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere}
+#mc-contact svg{width:25px;height:25px;flex:none}
+#coleccion input{height:50px!important;font:16px/22px Arial,sans-serif;padding:10px 12px}
